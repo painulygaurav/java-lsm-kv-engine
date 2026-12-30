@@ -43,7 +43,7 @@ Built to master database persistence internals: sequential vs. random disk I/O, 
 
 ## Getting Started
 ```bash
-git clone https://github.com/<your-username>/lsm-tree-storage-engine.git
+git clone https://github.com/<your-username>/java-lsm-kv-engine.git
 cd lsm-tree-storage-engine
 mvn clean test
 ```
